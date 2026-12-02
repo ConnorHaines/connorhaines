@@ -5,8 +5,8 @@
   "defaultKickoff": "14:30",
   "sourceUrl": "https://www.allwalessport.co.uk/rugby-union.aspx?cid=19787",
   "sourceStatus": "live",
-  "updatedAt": "2026-11-25T21:28:10.598Z",
-  "lastSuccessfulScrape": "2026-11-25T21:28:10.598Z",
+  "updatedAt": "2026-12-02T10:32:46.306Z",
+  "lastSuccessfulScrape": "2026-12-02T10:32:46.306Z",
   "fixtures": [
     {
       "id": "2026-09-19-abertysswg-falcons-hollybush",
@@ -312,22 +312,22 @@
       "source": "allwalessport"
     },
     {
-      "id": "2026-12-05-abersychan-alexanders-st-julians-hsob",
-      "date": "2026-12-05",
-      "kickoff": "14:30",
-      "competition": "League",
-      "home": "Abersychan Alexanders RFC",
-      "away": "St Julians HSOB RFC",
-      "hollybushPlaying": false,
-      "source": "allwalessport"
-    },
-    {
       "id": "2026-12-05-bettws-brynithel",
       "date": "2026-12-05",
       "kickoff": "14:30",
       "competition": "League",
       "home": "Bettws RFC",
       "away": "Brynithel RFC",
+      "hollybushPlaying": false,
+      "source": "allwalessport"
+    },
+    {
+      "id": "2026-12-05-st-julians-hsob-abersychan-alexanders",
+      "date": "2026-12-05",
+      "kickoff": "14:30",
+      "competition": "League",
+      "home": "St Julians HSOB RFC",
+      "away": "Abersychan Alexanders RFC",
       "hollybushPlaying": false,
       "source": "allwalessport"
     },
