@@ -5,8 +5,8 @@
   "defaultKickoff": "14:30",
   "sourceUrl": "https://www.allwalessport.co.uk/rugby-union.aspx?cid=19787",
   "sourceStatus": "live",
-  "updatedAt": "2026-12-02T10:32:46.306Z",
-  "lastSuccessfulScrape": "2026-12-02T10:32:46.306Z",
+  "updatedAt": "2026-12-05T20:12:16.368Z",
+  "lastSuccessfulScrape": "2026-12-05T20:12:16.368Z",
   "fixtures": [
     {
       "id": "2026-09-19-abertysswg-falcons-hollybush",
@@ -318,16 +318,6 @@
       "competition": "League",
       "home": "Bettws RFC",
       "away": "Brynithel RFC",
-      "hollybushPlaying": false,
-      "source": "allwalessport"
-    },
-    {
-      "id": "2026-12-05-st-julians-hsob-abersychan-alexanders",
-      "date": "2026-12-05",
-      "kickoff": "14:30",
-      "competition": "League",
-      "home": "St Julians HSOB RFC",
-      "away": "Abersychan Alexanders RFC",
       "hollybushPlaying": false,
       "source": "allwalessport"
     },
@@ -802,6 +792,18 @@
   ],
   "allResults": [
     {
+      "id": "2026-12-05-bettws-brynithel",
+      "date": "2026-12-05",
+      "kickoff": "14:30",
+      "competition": "League",
+      "home": "Bettws RFC",
+      "homeScore": 7,
+      "awayScore": 12,
+      "away": "Brynithel RFC",
+      "hollybushPlaying": false,
+      "source": "allwalessport"
+    },
+    {
       "id": "2026-11-07-bettws-hafodyrynys",
       "date": "2026-11-07",
       "kickoff": "14:30",
@@ -1048,6 +1050,16 @@
       "isHollybush": false
     },
     {
+      "team": "Brynithel RFC",
+      "played": 4,
+      "won": 2,
+      "drawn": 0,
+      "lost": 2,
+      "points": 8,
+      "deducted": false,
+      "isHollybush": false
+    },
+    {
       "team": "Hafodyrynys RFC",
       "played": 4,
       "won": 1,
@@ -1059,11 +1071,11 @@
     },
     {
       "team": "Bettws RFC",
-      "played": 4,
+      "played": 5,
       "won": 1,
       "drawn": 0,
-      "lost": 3,
-      "points": 7,
+      "lost": 4,
+      "points": 8,
       "deducted": false,
       "isHollybush": false
     },
@@ -1076,16 +1088,6 @@
       "points": 6,
       "deducted": false,
       "isHollybush": true
-    },
-    {
-      "team": "Brynithel RFC",
-      "played": 3,
-      "won": 1,
-      "drawn": 0,
-      "lost": 2,
-      "points": 4,
-      "deducted": false,
-      "isHollybush": false
     },
     {
       "team": "St Julians HSOB RFC",
