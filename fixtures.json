@@ -5,8 +5,8 @@
   "defaultKickoff": "14:30",
   "sourceUrl": "https://www.allwalessport.co.uk/rugby-union.aspx?cid=19787",
   "sourceStatus": "live",
-  "updatedAt": "2026-12-05T20:12:16.368Z",
-  "lastSuccessfulScrape": "2026-12-05T20:12:16.368Z",
+  "updatedAt": "2026-12-12T05:37:21.926Z",
+  "lastSuccessfulScrape": "2026-12-12T05:37:21.926Z",
   "fixtures": [
     {
       "id": "2026-09-19-abertysswg-falcons-hollybush",
@@ -529,26 +529,6 @@
       "home": "Hollybush RFC",
       "away": "Hafodyrynys RFC",
       "hollybushPlaying": true,
-      "source": "allwalessport"
-    },
-    {
-      "id": "2027-01-23-new-tredegar-brynithel",
-      "date": "2027-01-23",
-      "kickoff": "14:30",
-      "competition": "League",
-      "home": "New Tredegar RFC",
-      "away": "Brynithel RFC",
-      "hollybushPlaying": false,
-      "source": "allwalessport"
-    },
-    {
-      "id": "2027-01-23-penallta-athletic-bettws",
-      "date": "2027-01-23",
-      "kickoff": "14:30",
-      "competition": "League",
-      "home": "Penallta RFC Athletic",
-      "away": "Bettws RFC",
-      "hollybushPlaying": false,
       "source": "allwalessport"
     },
     {
