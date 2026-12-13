@@ -5,8 +5,8 @@
   "defaultKickoff": "14:30",
   "sourceUrl": "https://www.allwalessport.co.uk/rugby-union.aspx?cid=19787",
   "sourceStatus": "live",
-  "updatedAt": "2026-12-12T05:37:21.926Z",
-  "lastSuccessfulScrape": "2026-12-12T05:37:21.926Z",
+  "updatedAt": "2026-12-13T04:10:23.314Z",
+  "lastSuccessfulScrape": "2026-12-13T04:10:23.314Z",
   "fixtures": [
     {
       "id": "2026-09-19-abertysswg-falcons-hollybush",
@@ -734,6 +734,18 @@
   ],
   "results": [
     {
+      "id": "2026-12-12-hollybush-abertysswg-falcons",
+      "date": "2026-12-12",
+      "kickoff": "14:30",
+      "competition": "League",
+      "home": "Hollybush RFC",
+      "homeScore": 14,
+      "awayScore": 23,
+      "away": "Abertysswg Falcons RFC",
+      "hollybushPlaying": true,
+      "source": "allwalessport"
+    },
+    {
       "id": "2026-10-10-bettws-hollybush",
       "date": "2026-10-10",
       "kickoff": "14:30",
@@ -771,6 +783,54 @@
     }
   ],
   "allResults": [
+    {
+      "id": "2026-12-12-hafodyrynys-bettws",
+      "date": "2026-12-12",
+      "kickoff": "14:30",
+      "competition": "League",
+      "home": "Hafodyrynys RFC",
+      "homeScore": 17,
+      "awayScore": 7,
+      "away": "Bettws RFC",
+      "hollybushPlaying": false,
+      "source": "allwalessport"
+    },
+    {
+      "id": "2026-12-12-hollybush-abertysswg-falcons",
+      "date": "2026-12-12",
+      "kickoff": "14:30",
+      "competition": "League",
+      "home": "Hollybush RFC",
+      "homeScore": 14,
+      "awayScore": 23,
+      "away": "Abertysswg Falcons RFC",
+      "hollybushPlaying": true,
+      "source": "allwalessport"
+    },
+    {
+      "id": "2026-12-12-new-tredegar-abersychan-alexanders",
+      "date": "2026-12-12",
+      "kickoff": "14:30",
+      "competition": "League",
+      "home": "New Tredegar RFC",
+      "homeScore": 43,
+      "awayScore": 17,
+      "away": "Abersychan Alexanders RFC",
+      "hollybushPlaying": false,
+      "source": "allwalessport"
+    },
+    {
+      "id": "2026-12-12-st-julians-hsob-brynithel",
+      "date": "2026-12-12",
+      "kickoff": "14:30",
+      "competition": "League",
+      "home": "St Julians HSOB RFC",
+      "homeScore": 12,
+      "awayScore": 40,
+      "away": "Brynithel RFC",
+      "hollybushPlaying": false,
+      "source": "allwalessport"
+    },
     {
       "id": "2026-12-05-bettws-brynithel",
       "date": "2026-12-05",
@@ -991,21 +1051,21 @@
   "table": [
     {
       "team": "Abertysswg Falcons RFC",
-      "played": 5,
-      "won": 5,
+      "played": 6,
+      "won": 6,
       "drawn": 0,
       "lost": 0,
-      "points": 25,
+      "points": 29,
       "deducted": false,
       "isHollybush": false
     },
     {
       "team": "New Tredegar RFC",
-      "played": 4,
-      "won": 3,
+      "played": 5,
+      "won": 4,
       "drawn": 0,
       "lost": 1,
-      "points": 17,
+      "points": 22,
       "deducted": false,
       "isHollybush": false
     },
@@ -1020,61 +1080,61 @@
       "isHollybush": false
     },
     {
-      "team": "Abersychan Alexanders RFC",
-      "played": 5,
-      "won": 2,
-      "drawn": 0,
-      "lost": 3,
-      "points": 9,
-      "deducted": false,
-      "isHollybush": false
-    },
-    {
       "team": "Brynithel RFC",
-      "played": 4,
-      "won": 2,
+      "played": 5,
+      "won": 3,
       "drawn": 0,
       "lost": 2,
-      "points": 8,
+      "points": 13,
       "deducted": false,
       "isHollybush": false
     },
     {
       "team": "Hafodyrynys RFC",
-      "played": 4,
-      "won": 1,
+      "played": 5,
+      "won": 2,
       "drawn": 0,
       "lost": 3,
-      "points": 8,
+      "points": 12,
+      "deducted": false,
+      "isHollybush": false
+    },
+    {
+      "team": "Abersychan Alexanders RFC",
+      "played": 6,
+      "won": 2,
+      "drawn": 0,
+      "lost": 4,
+      "points": 9,
       "deducted": false,
       "isHollybush": false
     },
     {
       "team": "Bettws RFC",
-      "played": 5,
+      "played": 6,
       "won": 1,
       "drawn": 0,
-      "lost": 4,
+      "lost": 5,
       "points": 8,
       "deducted": false,
       "isHollybush": false
     },
     {
       "team": "Hollybush RFC",
-      "played": 3,
+      "played": 4,
       "won": 1,
       "drawn": 0,
-      "lost": 2,
+      "lost": 3,
       "points": 6,
       "deducted": false,
       "isHollybush": true
     },
     {
       "team": "St Julians HSOB RFC",
-      "played": 2,
+      "played": 3,
       "won": 0,
       "drawn": 0,
-      "lost": 2,
+      "lost": 3,
       "points": -3,
       "deducted": true,
       "isHollybush": false
