@@ -5,8 +5,8 @@
   "defaultKickoff": "14:30",
   "sourceUrl": "https://www.allwalessport.co.uk/rugby-union.aspx?cid=19787",
   "sourceStatus": "live",
-  "updatedAt": "2026-12-18T17:34:56.785Z",
-  "lastSuccessfulScrape": "2026-12-18T17:34:56.785Z",
+  "updatedAt": "2026-12-19T16:49:57.232Z",
+  "lastSuccessfulScrape": "2026-12-19T16:49:57.232Z",
   "fixtures": [
     {
       "id": "2026-09-19-abertysswg-falcons-hollybush",
@@ -734,6 +734,18 @@
   ],
   "results": [
     {
+      "id": "2026-12-19-penallta-athletic-hollybush",
+      "date": "2026-12-19",
+      "kickoff": "14:30",
+      "competition": "League",
+      "home": "Penallta RFC Athletic",
+      "homeScore": 59,
+      "awayScore": 21,
+      "away": "Hollybush RFC",
+      "hollybushPlaying": true,
+      "source": "allwalessport"
+    },
+    {
       "id": "2026-12-12-hollybush-abertysswg-falcons",
       "date": "2026-12-12",
       "kickoff": "14:30",
@@ -783,6 +795,18 @@
     }
   ],
   "allResults": [
+    {
+      "id": "2026-12-19-penallta-athletic-hollybush",
+      "date": "2026-12-19",
+      "kickoff": "14:30",
+      "competition": "League",
+      "home": "Penallta RFC Athletic",
+      "homeScore": 59,
+      "awayScore": 21,
+      "away": "Hollybush RFC",
+      "hollybushPlaying": true,
+      "source": "allwalessport"
+    },
     {
       "id": "2026-12-12-hafodyrynys-bettws",
       "date": "2026-12-12",
@@ -1071,11 +1095,11 @@
     },
     {
       "team": "Penallta RFC Athletic",
-      "played": 4,
-      "won": 3,
+      "played": 5,
+      "won": 4,
       "drawn": 0,
       "lost": 1,
-      "points": 15,
+      "points": 20,
       "deducted": false,
       "isHollybush": false
     },
@@ -1121,10 +1145,10 @@
     },
     {
       "team": "Hollybush RFC",
-      "played": 4,
+      "played": 5,
       "won": 1,
       "drawn": 0,
-      "lost": 3,
+      "lost": 4,
       "points": 6,
       "deducted": false,
       "isHollybush": true
